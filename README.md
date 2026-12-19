@@ -10,6 +10,7 @@ Cree una base vacía para las pruebas, selecciónela en SSMS y ejecute por orden
 2. `sql/02-indices.sql`: unicidad de la ocupación y búsqueda.
 3. `sql/03-procedimientos.sql`: reserva y pago con transacciones.
 4. `sql/04-datos.sql`: dos rutas, dos buses de 12 asientos y tres salidas una semana después de la instalación.
+5. `sql/05-ruta-arequipa.sql`: ruta Lima - Arequipa con un bus de 12 asientos y dos salidas. Los cambios de datos van en un archivo nuevo, porque `migrar` no vuelve a ejecutar un script que ya aplicó.
 
 En una base de demostración recién creada, `pruebas/reglas.sql` verifica la repetición de solicitudes, el conflicto de asiento, la unicidad del comprobante y otra salida del mismo bus. El script genera operaciones ficticias. GitHub Actions lo ejecuta en una instancia nueva y temporal. Use la instalación por migraciones o la manual en bases distintas.
 
